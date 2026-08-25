@@ -64,4 +64,5 @@ const submitForm = () => {
     attendanceType: attendanceType.value,
     email: email.value
   })
+  </script>
 }

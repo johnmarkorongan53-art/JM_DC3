@@ -1,5 +1,6 @@
 import { createApp } from 'vue'
 import './style.css'
-import EventForm from './EventForm.vue/index.js'
-import EventDisplay from './EventDisplay.vue'
+import App from './App.vue'
+
+createApp(App).mount('#app')
 
